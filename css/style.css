@@ -1,0 +1,25 @@
+@media (max-width: 640px) {
+  .sebeb .grid > div {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+    align-items: center !important; 
+      
+  }
+}
+
+@media (max-width: 768px) {
+  .telebe.grid.grid-cols-1 > div {
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1299px) {
+  .socialhidden {
+    display: none !important;
+  }
+  .muraciet{
+    margin-left: 50px !important; 
+  }
+  }
+  

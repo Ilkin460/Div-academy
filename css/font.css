@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=MuseoModerno:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: "Caviar Dreams";
+    src: url('font/Caviar/CaviarDreams.ttf');
+}
+
+@font-face {
+    font-family: "Myriad Pro"; 
+    src: url('font/Myriad/MYRIADPRO-REGULAR.OTF');
+}
+
+@font-face {
+    font-family: "Proxima Nova"; 
+    src: url('font/Proxima/proximanova-regular.otf');
+}
+@font-face {
+    font-family: "Averta"; 
+    src: url('font/Averta/AvertaDemoPECuttedDemo-Regular.otf');
+}
